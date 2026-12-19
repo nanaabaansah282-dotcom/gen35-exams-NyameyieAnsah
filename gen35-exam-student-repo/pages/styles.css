@@ -1,0 +1,36 @@
+/* Write your CSS here. The page card.html uses this file.
+   Step 1: body
+   Step 2: .card
+   Step 3: .card h2
+   Step 4: .row
+   Step 5: .btn and .btn:hover */
+body{
+   background-color: bisque;
+   font-family: 'Courier New', Courier, monospace;
+}
+
+.card{
+   background-color:bisque;
+   padding:6px;
+   border-radius:10px;
+}
+
+.card h2{
+   color:black;
+   font-size:larger;
+}
+
+.row{
+   display:flex;
+   flex-direction: row;
+   justify-content: space-between;
+}
+
+.btn{
+   background-color: burlywood;
+   padding:4px;
+}
+
+.btn:hover{
+   background-color: brown;
+}
